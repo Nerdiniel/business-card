@@ -1,0 +1,46 @@
+body {
+    margin: 20px;
+    /*
+    Challenge:
+    Find a web safe font you like, and add it 
+    to your card.
+    */
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.avatar {
+    width: 150px;
+    border-radius: 100px;
+}
+
+.card {
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    background: #63768d;
+    color: white;
+    border-bottom: 8px solid #554971;
+    border-top: 5px solid #554971;
+    border-radius: 60px;
+    }
+    
+.card:hover {
+    background: #554971;
+    border-bottom: 8px solid #63768d;
+    border-top: 5px solid #63768d;
+    border-radius: 60px;
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
+
+.card-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
